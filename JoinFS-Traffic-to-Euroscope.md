@@ -19,4 +19,4 @@ This will now generate a file in your JoinFS working directory called 'whazzup.t
 
 1) Your JoinFS_WHAZZUP = C:\Users\'USERNAME'\AppData\Local\JoinFS\whazzup.txt location needs to be updated to reflect where your whazzup.txt is located
 
-Please note: you can amend any additional settings to suit your personalised situation but these will work with the default Euroscope setup. 
+**Please note:** you can amend any additional settings to suit your personalised situation but these will work with the default Euroscope setup. 
