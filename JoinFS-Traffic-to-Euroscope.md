@@ -15,3 +15,21 @@ _Figure 1._ Settings page for JoinFS
 
 This will now generate a file in your JoinFS working directory called 'whazzup.txt'. This will broadcast the JoinFS traffic to the file and can be read in FSD format for Euroscope. 
 
+`[FEATURES]
+SSC = False
+JoinFS = True
+FSHub = False
+
+[EUROSCOPE]
+IP = 127.0.0.1
+PORT = 6809
+
+[PATHS]
+SSC_URL = ""
+JoinFS_WHAZZUP = C:\Users\benst\AppData\Local\JoinFS-FS2024\whazzup.txt
+FSHUB_FILE = ""
+
+[SETTINGS]
+UPDATE_INTERVAL = 5
+ASSUME_DELAY = 5
+VATSIM_CACHE_TIME = 30`
