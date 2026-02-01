@@ -31,4 +31,4 @@ _Figure 2._ Setup configuration for Euroscope
 <img width="442" height="336" alt="Screenshot 2026-02-01 at 13 48 13" src="https://github.com/user-attachments/assets/f993dbe1-d7b6-40a7-a348-a0226b511ecc" />
 
 
-1) 
+1) If in the UK, you will need to install the [UK Controller Pack](https://docs.vatsim.uk/General/Software%20Downloads/Controller%20Pack%20%26%20Sector%20File/)
