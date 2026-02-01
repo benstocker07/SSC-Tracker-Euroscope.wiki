@@ -14,4 +14,4 @@ In some, rarer cases, a user may have submitted a flight plan to VATSIM while al
 
 ## JoinFS
 
-There is a separate file that loads JoinFS (MSFS20/24 and X-Plane) traffic instead of SSC-Tracker traffic. See the respective Wiki page for more information. 
+There is a separate file that loads JoinFS (MSFS20/24 and X-Plane) traffic instead of SSC-Tracker traffic. [See the respective Wiki page for more information.](https://github.com/benstocker07/SSC-Tracker-Euroscope/wiki/JoinFS-Traffic-to-Euroscope)
