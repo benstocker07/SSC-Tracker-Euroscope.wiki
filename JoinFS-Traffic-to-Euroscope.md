@@ -15,7 +15,8 @@ _Figure 1._ Settings page for JoinFS
 
 This will now generate a file in your JoinFS working directory called 'whazzup.txt'. This will broadcast the JoinFS traffic to the file and can be read in FSD format for Euroscope. 
 
-`[FEATURES]
+`
+[FEATURES]
 SSC = False
 JoinFS = True
 FSHub = False
@@ -32,4 +33,5 @@ FSHUB_FILE = ""
 [SETTINGS]
 UPDATE_INTERVAL = 5
 ASSUME_DELAY = 5
-VATSIM_CACHE_TIME = 30`
+VATSIM_CACHE_TIME = 30
+`
