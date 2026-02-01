@@ -61,7 +61,7 @@ Everything should now be set up properly and SSC traffic, from your server, shou
 ***
 ## Note regarding auto-profile loading
 
-Your profile will auto-reload on your next loading of Euroscope. You can unselect this under 'Other Settings', see Figure 5.
+Your profile will auto-reload on your next loading of Euroscope. So, for example, if I logged in as EGLL_S_APP (Heathrow Approach) this profile would automatically be reloaded. You can unselect this feature under 'Other Settings', see Figure 5.
 
 _Figure 5._ Untick Auto load last profile on startup to select a new profile on each startup of Euroscope.
 
