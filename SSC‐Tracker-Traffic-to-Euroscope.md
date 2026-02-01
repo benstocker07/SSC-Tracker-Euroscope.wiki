@@ -58,4 +58,13 @@ _Figure 4._ Setup configuration for Euroscope
 Everything should now be set up properly and SSC traffic, from your server, should be visible. 
 
 
+***
+## Note regarding auto-profile loading
+
+Your profile will auto-reload on your next loading of Euroscope. You can unselect this under 'Other Settings', see Figure 5.
+
+_Figure 5._ Untick Auto load last profile on startup to select a new profile on each startup of Euroscope.
+
+<img width="334" height="189" alt="Screenshot 2026-02-01 at 15 28 06" src="https://github.com/user-attachments/assets/667e15e3-dde4-4b82-9e4c-39961a012762" />
+
 **Note:** Euroscope will re-open the exact same profile, automatically, the next time you load it. 
