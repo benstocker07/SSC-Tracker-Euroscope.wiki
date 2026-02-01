@@ -16,7 +16,7 @@ After setting up the SSC-Tracker settings, as above, Euroscope can then be set u
 
 Euroscope runs on a series of _'Profiles'_ which are pre-made code for a specific airport, position or sector. The profile you select within Euroscope will depend on where you want to control and what type (i.e. ground, tower, approach, director or center). 
 
-Once Euroscope is loaded, it will ask you to load a profile. If in the UK, you can find them within the UK Controller Pack. 
+Once Euroscope is loaded, it will ask you to load a profile. If in the UK, you can find them within the UK Controller Pack. The UK Controller Pack is automatically downloaded and installed via the script if it is not detected.
 
 You can find the profiles at your **C:\Users'USERNAME'\AppData\Roaming\Euroscope** path, then **UK**, below as Figure 1.
 
