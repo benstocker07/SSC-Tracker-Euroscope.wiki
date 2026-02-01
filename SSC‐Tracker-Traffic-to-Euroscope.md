@@ -38,7 +38,7 @@ _Figure 3._ An example of the .prf (again, for Bristol)
 
 **Note:** there are different types of .prf. An SMR is for 'Surface Movement' (i.e. ground), some are ATM (for tower and approach) and some may be for wider sectors. Play around and explore which .prf works for you!
 
-**Military controlling can be found under the folder 'Military' within the UK folder**
+**Military controlling can be found under the folder 'Military' within the UK folder**. You can control various airspaces, but UK airspace can be controlled via **Military APC.prf**.
 
 _Figure 2._ Setup configuration for Euroscope
 
