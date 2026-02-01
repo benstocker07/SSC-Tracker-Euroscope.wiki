@@ -1,1 +1,1 @@
-SSC-Traffic to Euroscope
+This guidance is for those wanting to use SSC-Tracker as a source for their Euroscope traffic.
