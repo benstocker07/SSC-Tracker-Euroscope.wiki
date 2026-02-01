@@ -40,7 +40,7 @@ _Figure 3._ An example of the .prf (again, for Bristol)
 
 **Military controlling can be found under the folder 'Military' within the UK folder**. You can control various airspaces, but UK airspace can be controlled via **Military APC.prf**.
 
-_Figure 2._ Setup configuration for Euroscope
+_Figure 4._ Setup configuration for Euroscope
 
 <img width="442" height="336" alt="Screenshot 2026-02-01 at 13 48 13" src="https://github.com/user-attachments/assets/f993dbe1-d7b6-40a7-a348-a0226b511ecc" />
 
