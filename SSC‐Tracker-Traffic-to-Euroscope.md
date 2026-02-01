@@ -1,30 +1,44 @@
-This guidance is for those wanting to use JoinFS as a source for their Euroscope traffic. 
+This guidance is for those wanting to use SSC-Tracker as a source for their Euroscope traffic. 
 
 The following steps will explain the process. 
 
-## Step 1: Open JoinFS settings
+## Step 1: Open SSC as normal
 
-1) Select 'File'
-2) Select 'Settings'
+1) SSC-tracker will send SSC traffic to Euroscope, so SSC must remain open whenever you are controlling
 
-_Figure 1._ Settings page for JoinFS
+**Guidance for installing SSC-tracker [can be found here](https://ssc-tracker.org/help.html)**
 
-<img width="360" height="315" alt="Screenshot 2026-02-01 at 13 25 13" src="https://github.com/user-attachments/assets/701ed81b-b50e-4e26-994f-0398fedecd24" />
+## Step 2: Setting up Euroscope
 
+### Setting up a profile
 
-3) Tick the checkbox 'whazzup.txt'
+After setting up SSC settings, as above, Euroscope can then be set up. 
 
-This will now generate a file in your JoinFS working directory called 'whazzup.txt'. This will broadcast the JoinFS traffic to the file and can be read in FSD format for Euroscope. 
+Euroscope runs on a series of _'Profiles'_ which are pre-made code for a specific airport, position or sector. The profile you select within Euroscope will depend on where you are wanting to control and what type (i.e. ground, tower, approach, director or center). 
 
-## Step 2: Download and update the JoinFS_config.txt file
+Once Euroscope is loaded, it will ask you to load a profile. If in the UK, you can find them within the UK Controller Pack. 
 
-1) Your JoinFS_WHAZZUP = C:\Users\'USERNAME'\AppData\Local\JoinFS\whazzup.txt location needs to be updated to reflect where your whazzup.txt is located **(I am updating the settings so that the script will soon auto-detect your JoinFS installations)**
+You can find the profiles at your **C:\Users'USERNAME'\AppData\Roaming\Euroscope** path, then **UK**, below as Figure 1.
 
-**Please note:** you can amend any additional settings to suit your personalised situation but these will work with the default Euroscope setup. 
+_Figure 1._ Location of UK Controller Pack (will be formatted slightly different to me using Wine on Mac!)
 
-## Setting up Euroscope
+<img width="397" height="228" alt="Screenshot 2026-02-01 at 14 10 15" src="https://github.com/user-attachments/assets/5521d426-2660-45c3-b408-6009037164b6" />
 
-After setting up JoinFS's settings, as above, Euroscope can then be set up. 
+Then, navigate within the **UK** folder 
+
+_Figure 2._ Within the UK folder, each airfield will have a specific folder (i.e. Bristol). 
+
+<img width="380" height="361" alt="Screenshot 2026-02-01 at 14 10 37" src="https://github.com/user-attachments/assets/85ca8f4f-0ab0-4286-82cc-62f72279801c" />
+
+Next, load the appropriate **.prf file ** for your chosen airfield/sector
+
+_Figure 3._ An example of the .prf (again, for Bristol)
+
+<img width="418" height="118" alt="Screenshot 2026-02-01 at 14 17 35" src="https://github.com/user-attachments/assets/ceadd2b6-1399-4156-8618-6e46b605df81" />
+
+**Note:** there are different types of .prf. An SMR is for 'Surface Movement' (i.e. ground), some are ATM (for tower and approach) and some may be for wider sectors. Play around and explore which .prf works for you!
+
+**Military controlling can be found under the folder 'Military' within the UK folder**
 
 _Figure 2._ Setup configuration for Euroscope
 
