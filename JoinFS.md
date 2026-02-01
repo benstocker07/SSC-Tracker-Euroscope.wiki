@@ -1,0 +1,1 @@
+This guidance is for those wanting to use JoinFS as a source for their Euroscope traffic. 
