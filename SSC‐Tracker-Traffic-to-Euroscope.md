@@ -49,7 +49,7 @@ _Figure 4._ Setup configuration for Euroscope
 
 2) Click 'Connect' in the top, left-hand corner of Euroscope
 
-3) Configure Euroscope as you need. You can pick any callsign, facility and rating. **Ensure that your server is localhost or 127.0.0.1**
+3) Configure Euroscope as you need. You can pick any callsign, facility and rating. **Ensure that your server is localhost or 127.0.0.1**. If you have additional Euroscope servers, they can be used but must have port **6809** exposed. 
 
 4) Real name, certificate and password are irrelevant but require something in each field. Go wild!
 
