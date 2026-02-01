@@ -13,3 +13,5 @@ _Figure 1._ Settings page for JoinFS
 
 3) Tick the checkbox 'whazzup.txt'
 
+This will now generate a file in your JoinFS working directory called 'whazzup.txt'. This will broadcast the JoinFS traffic to the file and can be read in FSD format for Euroscope. 
+
