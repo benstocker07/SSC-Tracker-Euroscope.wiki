@@ -56,3 +56,6 @@ _Figure 4._ Setup configuration for Euroscope
 5) Run the SSC - Euroscope.py file and **then** select 'Connect' in Euroscope.
 
 Everything should now be set up properly and SSC traffic, from your server, should be visible. 
+
+
+**Note:** Euroscope will re-open the exact same profile, automatically, the next time you load it. 
