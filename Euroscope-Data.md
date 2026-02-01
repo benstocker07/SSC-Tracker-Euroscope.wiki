@@ -10,4 +10,8 @@ Flight plans are pulled from the vTAC RAF's RAF Brize Norton 'airline' to go alo
 
 ## VATSIM
 
-In some, rarer cases, a user may have submitted a flight plan to VATSIM while also using SSC-Tracker. The VATSIM server will be checked for each callsignbthat does not have a flight plan, in case one is submitted there.
+In some, rarer cases, a user may have submitted a flight plan to VATSIM while also using SSC-Tracker. The VATSIM server will be checked for each callsign that does not have a flight plan, in case one is submitted there.
+
+## JoinFS
+
+There is a separate file that loads JoinFS (MSFS20/24 and X-Plane) traffic instead of SSC-Tracker traffic. See the respective Wiki page for more information. 
