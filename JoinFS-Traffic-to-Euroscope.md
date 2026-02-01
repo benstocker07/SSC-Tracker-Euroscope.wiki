@@ -32,3 +32,13 @@ _Figure 2._ Setup configuration for Euroscope
 
 
 1) If in the UK, you will need to install the [UK Controller Pack](https://docs.vatsim.uk/General/Software%20Downloads/Controller%20Pack%20%26%20Sector%20File/)
+
+2) Click 'Connect' in the top, left-hand corner of Euroscope
+
+3) Configure Euroscope as you need. You can pick any callsign, facility and rating. **Ensure that your server is localhost or 127.0.0.1**
+
+4) Real name, certificate and password are irrelevant but require something in each field. Go wild!
+
+5) Run the JoinFS_traffic.py file and **then** select 'Connect' in Euroscope.
+
+Everything should now be set up properly and JoinFS traffic, from your server, should be visible. 
