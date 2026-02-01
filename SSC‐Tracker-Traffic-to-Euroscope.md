@@ -2,7 +2,7 @@ This guidance is for those wanting to use SSC-Tracker as a source for their Euro
 
 The following steps will explain the process. 
 
-## Step 1: Open SSC as normal
+## Step 1: Open SSC-Tracker as normal
 
 1) SSC-tracker will send SSC traffic to Euroscope, so SSC must remain open whenever you are controlling
 
@@ -12,9 +12,9 @@ The following steps will explain the process.
 
 ### Setting up a profile
 
-After setting up SSC settings, as above, Euroscope can then be set up. 
+After setting up the SSC-Tracker settings, as above, Euroscope can then be set up. 
 
-Euroscope runs on a series of _'Profiles'_ which are pre-made code for a specific airport, position or sector. The profile you select within Euroscope will depend on where you are wanting to control and what type (i.e. ground, tower, approach, director or center). 
+Euroscope runs on a series of _'Profiles'_ which are pre-made code for a specific airport, position or sector. The profile you select within Euroscope will depend on where you want to control and what type (i.e. ground, tower, approach, director or center). 
 
 Once Euroscope is loaded, it will ask you to load a profile. If in the UK, you can find them within the UK Controller Pack. 
 
